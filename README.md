@@ -1,12 +1,14 @@
 # 🐚 Kyle Coral Playtester Feedback
 
-Thanks for helping test [Kyle Coral](https://clovermeadowgames.com/kyle-coral). This is the public spot for bug reports and feedback on the demo. No account approvals or permissions needed; just open an issue.
+Thanks for helping test [Kyle Coral](https://clovermeadowgames.com/kyle-coral). This is the public spot for bug reports and feedback on the game and its free demo. No account approvals or permissions needed; just open an issue.
 
 Kyle Coral is an underwater cave-diving adventure: hold your breath, thread a flooded cave, refill at air pockets, and get back to the surface before your air runs out.
 
 ## Found a bug? The fast way
 
 In the game, press **Esc** → **Report a Bug**. That opens a report with your seed, level, biome, and version already filled in, so we can regenerate your exact cave and see the problem ourselves. Say what happened, hit Submit, done.
+
+No GitHub account? Pick **No account: quick form** on the same screen, or use the [feedback form](https://kyle-coral-feedback.clovermeadowgames.com). It sends the same report, seed included, with no sign-in.
 
 ## Rather write it up yourself?
 
@@ -37,4 +39,3 @@ When a report is especially sharp (a clean repro, a nasty edge case, a clip that
 - What the test build shares, and what it never does: [PRIVACY.md](PRIVACY.md).
 
 Thanks for diving with us.
-Cam & the boys
