@@ -19,7 +19,7 @@ Settings anytime). The public build sends nothing unless you turn it on.
 There's a **Send Play Data** switch in **Settings** (in the pause menu and on the main menu). Its
 starting position depends on which build you have:
 
-- **Public build (the Steam demo, and the full game later):** **off**, and the game **asks first**.
+- **Public build (the Steam game and its free demo):** **off**, and the game **asks first**.
   It only turns on if you say yes to a plain-language prompt that explains what's sent.
 - **Invite-only test build** (including the Steam `playtest` branch the crew runs): **on**, because
   testers joined to help tune the game. The title screen says so the moment the game opens, and the
